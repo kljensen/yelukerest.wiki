@@ -106,7 +106,7 @@ There are a number of manual steps to get up-and-running with a new instance for
 2. `docker volume create --name=yelukerest-pg-data`, or whatever volume you specified in the .env
 3. Start the db image `docker-compose -f ./docker-compose.base.yaml -f ./docker-compose.prod.yaml up db`
 3. Run migrations `./bin/migratedb.sh .env`
-4. Set the passwords for 'authenticator' and 'authapp' in the database.
+4. Set the passwords for 'authenticator' and 'authapp' in the database. Run `./bin/db_connect.sh`
    ```
    ALTER USER authenticator WITH PASSWORD 'wooley-woot-woot'
    ALTER USER authapp WITH PASSWORD 'wooley-woot-woot'
